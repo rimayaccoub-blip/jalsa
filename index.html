@@ -48,16 +48,6 @@ h2:before{content:"";position:absolute;top:0;inset-inline-start:0;width:44px;hei
 .hero{background:var(--sand);padding:56px 0 64px;border-bottom:1px solid var(--line)}
 .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
 .hero .heroVideo.heroVideo{margin:0 auto;max-width:400px;width:100%}
-.booking{display:grid;grid-template-columns:.6fr 1.4fr;margin-top:48px;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:0 20px 44px rgba(30,58,86,.12)}
-.booking-info{background:var(--forest);padding:34px 28px;color:#e7e3dd}
-.booking-info .clock{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);color:var(--gold2);display:grid;place-items:center;margin-bottom:14px}
-.booking-info h2{color:#fff;font-size:25px;margin:0 0 12px}
-.hero .booking-info p{color:#d5dde5;font-size:17px}
-.hero .booking-info .bk-time{color:var(--gold2);font-weight:600}
-.hero .booking-info .bk-note{font-size:15px;border-top:1px solid rgba(255,255,255,.16);padding-top:14px;margin-top:20px}
-.booking-cal{padding:10px 10px 14px;min-width:0}
-.booking-cal iframe{width:100%;height:960px;border:0;display:block}
-.bk-link{display:block;text-align:center;font-size:14px;color:var(--mut);padding-top:8px}
 .hero h1{font-size:clamp(23px,3.2vw,34px);margin:16px 0 16px;color:var(--forest)}
 .hero h1 span{color:var(--forest3);font-weight:500;display:block;margin-top:6px}
 .hero p{color:var(--ink);font-size:18.5px;margin:0 0 10px;max-width:720px}
@@ -70,6 +60,9 @@ h2:before{content:"";position:absolute;top:0;inset-inline-start:0;width:44px;hei
 .sessionbox{display:flex;align-items:flex-start;gap:12px;background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--forest);border-radius:6px;padding:14px 18px;margin-top:22px;max-width:620px}
 .sessionbox .clock{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--forest);color:var(--gold2);display:grid;place-items:center;font-size:17px;margin-top:2px}
 .sessionbox b{display:block;color:var(--forest);font-family:'Readex Pro';font-weight:600}
+.bk-btn{display:inline-block;margin-top:14px;background:var(--forest);color:#fff;text-decoration:none;border-radius:6px;padding:12px 24px;font:600 16.5px 'Readex Pro',sans-serif}
+.bk-btn:hover{background:var(--forest2)}
+html{scroll-behavior:smooth}
 .sessionbox span{color:var(--mut);font-size:15.5px;line-height:1.7}
 
 /* ABOUT */
@@ -154,10 +147,8 @@ footer a{color:var(--gold2);text-decoration:none}
 
 @media (max-width:860px){
   section{padding:58px 0}
-  .hero-grid,.booking{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:1fr}
   .hero-grid{gap:34px}
-  .booking-cal iframe{height:980px}
-  .booking-cal{padding:4px 0 14px}
   .hero-photo{max-width:320px;margin-inline:auto;order:-1}
   .hero-photo:before{inset:12px -12px -12px 12px}
   .topbar .tb-note{display:none}
@@ -212,24 +203,13 @@ footer a{color:var(--gold2);text-decoration:none}
       <span class="eyebrow">فتحت البزنس عشان تربح وتأثّر.. بس الربح مش متل ما تخيّلت؟</span>
       <h1>جلسة استراتيجية لتطوير ونمو البزنس: <span>ليش البزنس مش عم يربح قد الشغل اللي بتحطه، وشو أول خطوة لدخل بتقدر تخطط عليه كل شهر.</span></h1>
       <p>يمكن في طلب، ويمكن في دخل.. بس آخر الشهر الأرقام مش عم تحكي نفس القصة. قبل ما نحكي، حبيت تعرفني أكثر: كيف بشتغل، وشو صار مع ناس اشتغلنا سوا.</p>
+      <div class="sessionbox">
+        <div class="clock" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div><b>محادثة ملائمة للبزنس، 20–30 دقيقة.</b><span>منفحص وين القفزة الجاي في البزنس ومنلاءم الك الخدمات في شركتنا.</span>
+        <a class="bk-btn" href="#contact">بدي أحجز محادثة ملائمة</a></div>
+      </div>
     </div>
     <div class="heroVideo"><video src="video/takbir-dakhl-v2.mp4" poster="img/poster-takbir-v2.jpg" controls playsinline preload="metadata"></video></div>
-  </div>
-  <div class="wrap">
-    <div class="booking" id="booking">
-      <div class="booking-info">
-        <div class="clock" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-        <h2>محادثة ملائمة للبزنس</h2>
-        <p class="bk-time">الجلسة بتاخد 20–30 دقيقة.</p>
-        <p>منفحص وين القفزة الجاي في البزنس ومنلاءم الك الخدمات في شركتنا.</p>
-        <p>اختار اليوم والساعة اللي بيناسبوك من التقويم.</p>
-        <p class="bk-note">حجزت موعدك؟ ما في داعي تحجز مرة ثانية.</p>
-      </div>
-      <div class="booking-cal">
-        <iframe id="rima-program-call" loading="lazy" src="https://pay.rimayaqub.com/widget/bookings/rima-program-call" title="حجز محادثة ملائمة للبزنس" scrolling="yes"></iframe>
-        <a class="bk-link" href="https://pay.rimayaqub.com/widget/bookings/rima-program-call" target="_blank" rel="noopener">التقويم ما فتح؟ افتحه بصفحة لحاله</a>
-      </div>
-    </div>
   </div>
 </header>
 
@@ -410,8 +390,8 @@ footer a{color:var(--gold2);text-decoration:none}
 <!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2>لسا ما حجزت؟ أو عندك سؤال قبل المقابلة؟</h2>
-    <p class="lead">اترك تفاصيلك هون، ومنرجعلك على الواتساب أو الإيميل.</p>
+    <h2>بدك تحجز محادثة ملائمة للبزنس؟</h2>
+    <p class="lead">عبّي تفاصيلك هون، وبعدها مباشرة بيطلعلك زر لاختيار اليوم والساعة. وإذا عندك سؤال قبل المقابلة، اكتبه بآخر الفورم.</p>
     <div class="contact-grid">
       <div class="cinfo">
         <h3>ريما يعقوب</h3>
@@ -434,11 +414,11 @@ footer a{color:var(--gold2);text-decoration:none}
           <input id="cf-type" name="type" placeholder="مثلًا: عيادة تجميل، مدرب، مكتب استشارات">
           <label for="cf-msg">شو حابب تسأل؟</label>
           <textarea id="cf-msg" name="msg"></textarea>
-          <button type="submit">ابعت التفاصيل</button>
+          <button type="submit">ابعت التفاصيل وكمّل لاختيار الموعد</button>
           <div class="err" id="cf-err">عبّي الاسم ورقم الواتساب لو سمحت.</div>
           <p class="note">التفاصيل بتوصل لريما بس، وما بتنشر بأي مكان.</p>
         </div>
-        <div class="ok" id="cf-ok"><b>وصلتنا التفاصيل.</b>منرجعلك قريبًا.</div>
+        <div class="ok" id="cf-ok"><b>وصلتنا التفاصيل.</b>ضل خطوة وحدة: اختار اليوم والساعة اللي بيناسبوك.<br><a class="bk-btn" id="cf-cal" href="https://pay.rimayaqub.com/widget/bookings/rima-program-call" target="_blank" rel="noopener">اختار موعد المحادثة</a></div>
       </form>
     </div>
   </div>
@@ -467,7 +447,12 @@ footer a{color:var(--gold2);text-decoration:none}
     var q=new URLSearchParams(location.search);
     var d={name:v('name'),phone:v('phone'),email:v('email'),type:v('type'),pain:'رسالة: '+v('msg'),ready:'',result:'تواصل من صفحة meeting',source:'meeting'+(q.get('utm_source')?' | '+q.get('utm_source'):'')};
     f.querySelector('button').disabled=true;
-    var done=function(){f.querySelector('.fields').style.display='none';ok.style.display='block';};
+    var done=function(){
+      var n=d.name.split(/\s+/),p=new URLSearchParams();
+      p.set('first_name',n.shift());if(n.length)p.set('last_name',n.join(' '));
+      p.set('phone',d.phone);if(d.email)p.set('email',d.email);
+      var c=document.getElementById('cf-cal');c.href=c.href.split('?')[0]+'?'+p.toString();
+      f.querySelector('.fields').style.display='none';ok.style.display='block';};
     fetch(EP+'?data='+encodeURIComponent(JSON.stringify(d)),{mode:'no-cors'}).then(done,done);
   });
 })();
